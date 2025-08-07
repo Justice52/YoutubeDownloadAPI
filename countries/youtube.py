@@ -88,7 +88,7 @@ if __name__ == "__main__":
 Simple YouTube Video Downloader using yt-dlp
 Usage: python download_youtube.py <video_url>
 """
-
+"""
 import sys
 import os
 
@@ -100,7 +100,7 @@ except ImportError:
 
 
 def download_video(url, output_path="./downloads"):
-    """Download YouTube video"""
+    # Download YouTube video
 
     # Create output directory if it doesn't exist
     os.makedirs(output_path, exist_ok=True)
@@ -125,7 +125,7 @@ def download_video(url, output_path="./downloads"):
 
 
 def download_audio_only(url, output_path="./downloads"):
-    """Download only audio from YouTube video"""
+    # Download only audio from YouTube video
 
     os.makedirs(output_path, exist_ok=True)
 
@@ -151,12 +151,12 @@ def download_audio_only(url, output_path="./downloads"):
 
 def main():
     # PASTE YOUR YOUTUBE URL HERE:
-    url = "https://www.youtube.com/watch?v=dCLhUialKPQ"  # <- Change this URL!
+    url = "http://www.youtube.com"  # <- Change this URL!
 
     # Set to True if you want audio only
     audio_only = False
 
-    if not url or url == "https://www.youtube.com/watch?v=dQw4w9WgXcQ":
+    if not url or url == "https://www.youtube.com/watch?v=dQw4wcQ":
         print("⚠️  Please edit the script and paste your YouTube URL where it says 'Change this URL!'")
         return
 
@@ -168,3 +168,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+"""
+
+
+
+my_list = ['apple','mango','orange']
+print(f'The popped items are:{my_list.pop(2)}')
+print(f'The updated items are:{my_list}')
